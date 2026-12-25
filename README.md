@@ -19,6 +19,14 @@
 
 <table>
   <tr>
+    <td width="40%"><a href="https://github.com/shinyuta/online-shopper-intent"><img src="assets/online-shopper-intent.webp" alt="Bar chart comparing logistic regression and a neural network, with the network's scores" width="100%"></a></td>
+    <td>
+      <b>Online Shopper Intent</b><br>
+      Predicts which shopping sessions end in a purchase.<br><br>
+      <a href="https://github.com/shinyuta/online-shopper-intent">GitHub</a>
+    </td>
+  </tr>
+  <tr>
     <td width="40%"><a href="https://github.com/shinyuta/Rate-My-Movie"><img src="assets/rate-my-movie.webp" alt="Rate My Movie search page with movie posters and ratings" width="100%"></a></td>
     <td>
       <b>Rate My Movie</b><br>
@@ -48,6 +56,7 @@
 
 <table>
   <tr><th align="left">Languages</th><td>JavaScript, Python, Java, HTML, CSS</td></tr>
+  <tr><th align="left">Data science</th><td>PyTorch, scikit-learn, pandas</td></tr>
   <tr><th align="left">Web</th><td>React, Node.js, Express, GraphQL</td></tr>
   <tr><th align="left">Databases</th><td>MongoDB, MySQL</td></tr>
   <tr><th align="left">Tools</th><td>Git, Webpack, Babel, Heroku, Photoshop</td></tr>
